@@ -1,0 +1,6 @@
+{
+  "messages": [
+    {"role": "user", "content": "什么是 NGINX？"},
+    {"role": "assistant", "content": "NGINX 是一款高性能的开源 Web 服务器，也常用作反向代理、负载均衡器和 HTTP 缓存。它采用事件驱动的异步架构，以低内存占用和高并发处理能力著称。"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "context": [
+    {"role": "system", "content": "你是一位资深后端工程师，回答简洁专业。"}
+  ],
+  "prompts": [
+    "用一句话介绍你自己。",
+    {
+      "prompt": "它有什么优缺点？",
+      "history": [
+        {"role": "user", "content": "什么是 Redis？"},
+        {"role": "assistant", "content": "Redis 是一个开源的内存键值数据库，支持字符串、哈希、列表、集合等数据结构，常用作缓存、消息队列和分布式锁。"}
+      ]
+    },
+    {
+      "prompt": "基于上面的对话，给出一个适合新手的部署建议。",
+      "history": [
+        {"role": "user", "content": "什么是 Docker？"},
+        {"role": "assistant", "content": "Docker 是一个容器化平台，可以将应用及其依赖打包成轻量级、可移植的容器，实现一次构建、到处运行。"},
+        {"role": "user", "content": "它和虚拟机有什么区别？"},
+        {"role": "assistant", "content": "容器共享宿主机内核，启动快、开销小；虚拟机则虚拟化整套硬件并运行完整操作系统，隔离性更强但更重。"}
+      ]
+    }
+  ]
+}

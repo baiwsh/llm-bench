@@ -1,0 +1,28 @@
+# ===== 敏感信息（绝不提交）=====
+keys.txt
+*.key
+*.pem
+.env
+.env.*
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ===== 运行产物 =====
+*.log
+*.pid
+llm_report.md
+llm_report.html
+smoke_data.csv
+smoke_report.md
+smoke_report.html
+
+# ===== 系统/编辑器 =====
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+python llm_bench.py --json-prompts prompts_with_context_compat.json --key-file keys.txt --base-url http://192.168.10.34:9998/v1 --model njet_ai_gw_9998 --rounds 1
