@@ -43,6 +43,6 @@ git checkout dev && git merge main
 
 ## 说明
 
-- 本仓库为私有仓库，GitHub 免费版不支持服务端分支保护，因此 `main` 的保护通过本地 `pre-push` 钩子实现（随仓库配置，禁止直接推送到 main）。
-- 紧急情况可用 `git push --no-verify` 绕过，但应在事后补齐 PR 记录。
-- 若日后升级 GitHub Pro 或将仓库转为公开，可再开启服务端保护规则。
+- `main` 分支已开启 GitHub 服务端保护：禁止直接 push、禁止 force push、禁止删除，合并必须通过 Pull Request。
+- 本地同时配置了 `pre-push` 钩子作为第一道拦截，避免误操作。
+- 紧急情况管理员可在 GitHub 上绕过审查直接合并，但应在事后补齐说明。
